@@ -1,0 +1,7 @@
+.github/**
+.vscode/**
+scripts/**
+.gitattributes
+.gitignore
+.markdownlint.json
+img/banner.png
